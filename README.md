@@ -3,7 +3,7 @@
 > Concise, practical engineering notes on Full-Stack Web & Agentic AI systems.
 
 <!-- TIL:BADGE:START -->
-![TIL Count](https://img.shields.io/badge/TILs-0-7aa2f7?style=flat-square&labelColor=1a1b26)
+![TIL Count](https://img.shields.io/badge/TILs-3-7aa2f7?style=flat-square&labelColor=1a1b26)
 <!-- TIL:BADGE:END -->
 ![Next.js](https://img.shields.io/badge/Next.js-7dcfff?style=flat-square&logo=nextdotjs&logoColor=c0caf5&labelColor=1a1b26)
 ![FastAPI](https://img.shields.io/badge/FastAPI-9ece6a?style=flat-square&logo=fastapi&logoColor=1a1b26&labelColor=1a1b26)
@@ -22,9 +22,9 @@ A living knowledge base of bite-sized fixes, architecture patterns, debugging ta
 | :--- | :--- | :---: |
 | [DevOps](#devops) | [`devops/`](devops/) | 0 |
 | [FastAPI](#fastapi) | [`fastapi/`](fastapi/) | 0 |
-| [LangGraph](#langgraph) | [`langgraph/`](langgraph/) | 0 |
-| [Next.js](#nextjs) | [`nextjs/`](nextjs/) | 0 |
-| [PostgreSQL](#postgresql) | [`postgresql/`](postgresql/) | 0 |
+| [LangGraph](#langgraph) | [`langgraph/`](langgraph/) | 1 |
+| [Next.js](#nextjs) | [`nextjs/`](nextjs/) | 1 |
+| [PostgreSQL](#postgresql) | [`postgresql/`](postgresql/) | 1 |
 <!-- TIL:TOPICS:END -->
 
 ---
@@ -42,15 +42,15 @@ _No TILs yet._
 
 ### LangGraph
 
-_No TILs yet._
+- [Reliable Structured Outputs in LangGraph Nodes](langgraph/structured-output-retries.md)
 
 ### Next.js
 
-_No TILs yet._
+- [Typed Error Handling in Next.js Server Actions](nextjs/server-actions-error-handling.md)
 
 ### PostgreSQL
 
-_No TILs yet._
+- [Avoiding Silent Denials in Multi-Tenant PostgreSQL RLS Policies](postgresql/supabase-rls-policies.md)
 <!-- TIL:INDEX:END -->
 
 ---
